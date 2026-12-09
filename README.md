@@ -16,8 +16,8 @@ Define the rule to use for source selection screening and team composition. OUTP
 
 | Group | Composition | Assigned records | Allocation |
 | :---- | :---- | :---- | :---- |
-| Group A | \- Researcher A (with expertise in AI, Software Engineering, and Cybersecurity); \- Regulatory Compliance Expert A (with knowledge of relevant standards, framework, and regulations) | 124 | Rows 1 to 124 after deduplication |
-| Group B | \- Researcher B (with expertise in AI, Software Engineering, and Cybersecurity); \- Regulatory Compliance Expert B (with knowledge of relevant standards, framework, and regulations) | 124 | Rows 125 to 248 after deduplication |
+| Group A | Researcher A (with expertise in AI, Software Engineering, and Cybersecurity); + Regulatory Compliance Expert A (with knowledge of relevant standards, framework, and regulations) | 124 | Rows 1 to 124 after deduplication |
+| Group B | Researcher B (with expertise in AI, Software Engineering, and Cybersecurity); + Regulatory Compliance Expert B (with knowledge of relevant standards, framework, and regulations) | 124 | Rows 125 to 248 after deduplication |
 
 
 ## 3 Screening
